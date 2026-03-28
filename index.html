@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muaz Kartal Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img src="imgs/img.jpg" alt="avatar" width="80" />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Muaz Kartal">Muaz Kartal</h1>
+            <p class="title">Computer Engineer</p>
+          </div>
+
+          <button class="info-more-btn" data-sidebar-btn>
+            <span>Show Contacts</span>
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info-more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:muazkartal22@gmail.com" class="contact-link"
+                  >muazkartal22@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+
+                <a href="tel:+905545542308" class="contact-link"
+                  >+90 (554) 554-2308</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Birthday</p>
+
+                <time datetime="2002">2002</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+
+                <address>Istanbul, Türkiye</address>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="main-content">
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <button class="navbar-link active" data-nav-link>About</button>
+            </li>
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Resume</button>
+            </li>
+          </ul>
+        </nav>
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">About me</h2>
+          </header>
+
+          <section class="about-text">
+            <p>
+              Computer Engineer focused on building production-ready
+              applications across different environments. Experience
+              contributing to international customer projects at Huawei by
+              developing mobile and wearable apps. Built highengagement consumer
+              applications with thousands of active users and developed the
+              software system for an electric vehicle multimedia platform.
+            </p>
+            <p>
+              Brings strong backend and deployment experience, supported by a
+              solid foundation in network operations and system-level
+              technologies. Experienced with modern development workflows and
+              capable of delivering reliable, scalable solutions end-to-end.
+            </p>
+          </section>
+
+          <section class="service">
+            <h3 class="h3 service-title">Portfolio</h3>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img src="imgs/erdemlicocuk.webp" alt="icon" width="40" />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    Native Android App: Erdemli Çocuk
+                  </h4>
+                  <div class="href-row">
+                    <div class="small-icon-box">
+                      <ion-icon name="link-outline"></ion-icon>
+                    </div>
+                    <a
+                      class="h4 service-item-href"
+                      target="_blank"
+                      href="https://play.google.com/store/apps/details?id=com.hopecoders.cocuk&hl=tr"
+                      >Google Play Page</a
+                    >
+                  </div>
+                  <p class="service-item-text">
+                    Engineered a production-scale Android application from the
+                    ground up, reaching <strong>50k+ installs</strong> and
+                    maintaining 6k MAU with high retention
+                    <strong>(20-min sessions)</strong>. Implemented modern
+                    Android best practices including <strong>Hilt</strong> for
+                    dependency injection, <strong>Room</strong> for persistent
+                    local storage, and <strong>Jetpack Compose</strong> for a
+                    declarative UI. Leveraged Kotlin Coroutines and Flow to
+                    manage complex asynchronous data streams from
+                    <strong>Firebase</strong>, resulting in a seamless,
+                    crash-free experience for
+                    <strong>1,000+ Daily Active Users.</strong> Integrated
+                    <strong>Glide</strong> for optimized image caching and
+                    memory management, focusing on high-performance rendering
+                    across a diverse range of devices.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img src="imgs/very.jpg" alt="icon" width="40" />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    Evry - Very Electric Vehicle Multimedia
+                  </h4>
+                  <div class="href-row">
+                    <div class="small-icon-box">
+                      <ion-icon name="link-outline"></ion-icon>
+                    </div>
+                    <a
+                      class="h4 service-item-href"
+                      target="_blank"
+                      href="https://www.very.com.tr/very.php"
+                      >Project Web Page</a
+                    >
+                  </div>
+                  <p class="service-item-text">
+                    Developed an Android-based
+                    <strong>multimedia system</strong> and tablet interface for
+                    the <strong>Very</strong> electric vehicle at YTU
+                    Technopark. Implemented
+                    <strong>UART communication protocols</strong> for seamless
+                    data exchange between the vehicle hardware and the
+                    multimedia software. Independently designed and built the
+                    complete software solution, including UI, communication
+                    layer, and hardware integration.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img src="imgs/web.jpg" alt="icon" width="40" />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    Full-Stack E-Commerce Platform
+                  </h4>
+                  <div class="href-row">
+                    <div class="small-icon-box">
+                      <ion-icon name="link-outline"></ion-icon>
+                    </div>
+                    <a
+                      class="h4 service-item-href"
+                      target="_blank"
+                      href="https://www.erdemlicocuk.com.tr/"
+                      >Project Web Page</a
+                    >
+                  </div>
+                  <p class="service-item-text">
+                    Engineered and launched a production-grade e-commerce
+                    ecosystem from scratch, currently supporting
+                    <strong>1,000+ active subscribers.</strong> Developed a
+                    high-performance, SEO-optimized frontend using
+                    <strong>React and Next.js,</strong> integrated with a robust
+                    <strong>Django backend API.</strong> To ensure system
+                    responsiveness, implemented an asynchronous task
+                    architecture using <strong>Celery</strong> and
+                    <strong>Redis</strong> for multi-threaded background
+                    processing and automated email management. The entire
+                    infrastructure is
+                    <strong>containerized via Docker,</strong> isolating
+                    services for maximum modularity, and deployed on a
+                    <strong>secured Ubuntu Linux VPS.</strong> Orchestrated the
+                    production environment using <strong>Nginx</strong> as a
+                    reverse proxy and Gunicorn as the WSGI server, implementing
+                    a hardened architecture to protect customer data and ensure
+                    24/7 availability.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img src="imgs/Screens.png" alt="icon" width="40" />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    Project Supported by TÜBİTAK-2209
+                  </h4>
+                  <p class="service-item-text">
+                    <strong>
+                      ML Algorithms and Continuous User-Based Authentication
+                      Using Sensor Data on Mobile Devices:</strong
+                    >
+                    Developed an innovative TÜBİTAK-funded mobile security
+                    project utilizing accelerometer and gyroscope data with
+                    machine learning to authenticate users continuously in the
+                    background. Integrated into a demo banking app, the solution
+                    achieved high accuracy while remaining seamless and
+                    privacy-preserving, eliminating the need for explicit user
+                    interaction.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img src="imgs/game.webp" alt="icon" width="40" />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Unity Mobile Game</h4>
+                  <div class="href-row">
+                    <div class="small-icon-box">
+                      <ion-icon name="link-outline"></ion-icon>
+                    </div>
+                    <a
+                      class="h4 service-item-href"
+                      target="_blank"
+                      href="https://play.google.com/store/apps/details?id=com.hopecoders.ErdemliCocuklarinMaceralari"
+                      >Google Play Page</a
+                    >
+                  </div>
+                  <p class="service-item-text">
+                    Built a mobile game <strong>using Unity and C#</strong> with
+                    20+ chapters and <strong>5k downloads</strong> and
+                    <strong>2k MAU</strong>, optimized for low-end devices and
+                    long-form engagement.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <article class="resume" data-page="resume">
+          <header>
+            <h2 class="h2 article-title">Resume</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Yildiz Technical University - Master’s Degree in Cybersecurity
+                  and Cryptography
+                </h4>
+                <span>2026-Present</span>
+                <p class="timeline-text">
+                  I dedicate myself to my professional work first, and in my
+                  remaining time, I’m working on a Master’s to expand my skills
+                  and knowledge
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Yildiz Technical University - Bachelor's Degree in Computer
+                  Engineering
+                </h4>
+                <span>2020 - 2025</span>
+                <p class="timeline-text">I graduated with 3.14/4.00 GPA.</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Experience</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Mobile Developer Advocate at Huawei Technologies Co. Ltd.
+                </h4>
+                <span>March 2025 - September 2025</span>
+                <p class="timeline-text">
+                  Worked on both local and international customer projects,
+                  providing development support for
+                  <strong>wearable</strong> and <strong>mobile</strong> devices
+                  within the HarmonyOS ecosystem. Left on my own initiative to
+                  pursue new opportunities in the sector, seeking growth and
+                  hands-on experience aligned with my career goals. Maintained
+                  excellent relations with my previous employer.<br />
+                  • Authored technical <strong>documentation</strong>,
+                  tutorials, and guides for Huawei Forums, Medium, and internal
+                  knowledge bases to support developers and broaden ecosystem
+                  adoption.<br />
+                  • Developed
+                  <strong
+                    >sample apps, industry applications, and technical
+                    showcases</strong
+                  >
+                  to demonstrate HarmonyOS capabilities and best practices.<br />
+                  • Contributed to multiple
+                  <strong>customer-facing projects</strong>, delivering
+                  improvements and features for mobile and wearable
+                  applications.<br />
+                  • Collaborated with cross-functional teams to refine developer
+                  tools, enhance platform usability, and
+                  <strong>support ecosystem innovation.</strong>
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Network Engineer at Türk Telekom
+                </h4>
+                <span>July 2023 - August 2024</span>
+                <p class="timeline-text">
+                  Worked as a part-time network engineer (4 days/week), ensuring
+                  uninterrupted operations of
+                  <strong>Network Management Systems (NMS).</strong><br />
+                  • Actively operated
+                  <strong>Huawei iMaster MAE (U2020)</strong> and performed core
+                  system administration tasks.<br />
+                  • Gained hands-on experience with security tools such as
+                  <strong
+                    >Active Directory, LDAP, Citrix, AAA/Radius, and
+                    IDM.</strong
+                  ><br />
+                  • Worked with essential network technologies including
+                  <strong>firewalls, routing, switching, and VLANs</strong>, and
+                  became familiar with core network protocols.<br />
+                  • Performed tasks such as
+                  <strong
+                    >alarm/error management, system configuration, software
+                    updates, user administration, and integration
+                    support.</strong
+                  ><br />
+                  • Conducted network diagnostics and traffic analysis using
+                  <strong>Wireshark</strong> and extensively worked with
+                  <strong>Linux-based systems.</strong>
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Sky Experience Intern at TUSAŞ
+                </h4>
+                <span>Nov 2022 - Dec 2022</span>
+                <p class="timeline-text">
+                  Observed cockpit software development in the KAAN project and
+                  gained exposure to defense industry standards and secure
+                  system integration.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Intern Researcher at TÜBİTAK
+                </h4>
+                <span>Jul 2022 - Nov 2022</span>
+                <p class="timeline-text">
+                  Built <strong>Selenium-based</strong> web scraping and
+                  <strong>Django REST</strong> backend to support
+                  <strong>AI-driven</strong> stock management research.
+                </p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="language-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Languages</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Turkish</h4>
+                <span>Native</span>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">English</h4>
+                <span
+                  >Professional Working Proficiency (B2/C1) (YÖKDİL 85)</span
+                >
+              </li>
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Arabic</h4>
+                <span>Elementary Proficiency (A2/B1)</span>
+              </li>
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="ribbon-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Bootcamps</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  TÜBİITAK BİLGEM YTE Bootcamp
+                </h4>
+                <span>Oct 2023</span>
+                <p class="timeline-text">
+                  Participated in an intensive training program focused on
+                  software engineering.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">TOFAŞ PROVA Bootcamp</h4>
+                <span>Sep 2023</span>
+                <p class="timeline-text">
+                  Completed a professional automotive software bootcamp with
+                  training in real-time systems, diagnostics, and communication
+                  protocols.
+                </p>
+              </li>
+            </ol>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
